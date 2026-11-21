@@ -1,4 +1,4 @@
    ### Страницы
-   * [[Домашняя|Home]]
-   * [[Начало работы|Start_Work]]
-     * [[WorkSpace]]
+   * [[Home]]
+   * [[Start_Work]]
+    * [[WorkSpace]]
